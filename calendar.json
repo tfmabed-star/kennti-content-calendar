@@ -1,7 +1,7 @@
 {
   "generated": "2026-07-14",
   "timezone": "Europe/Berlin",
-  "note": "PREP ONLY — n8n schedule not activated. export_calendar.py round-robins the 5 verified assets (4,85,141,821,829); daily_publish.py's asset-picker is separate and untouched.",
+  "note": "PREP ONLY — n8n schedule not activated. export_calendar.py round-robins the 5 assets (4,85,141,821,829); daily_publish.py's asset-picker is separate and untouched.",
   "assets": [
     4,
     85,
@@ -40,7 +40,7 @@
       "media_urls": [
         "https://raw.githubusercontent.com/tfmabed-star/kennti-content-calendar/main/media/1275d13f30454a7d.png",
         "https://raw.githubusercontent.com/tfmabed-star/kennti-content-calendar/main/media/2a9a57c69de330ff.png",
-        "https://raw.githubusercontent.com/tfmabed-star/kennti-content-calendar/main/media/742980cf2068d97f.png"
+        "https://raw.githubusercontent.com/tfmabed-star/kennti-content-calendar/main/media/bad21c46763a08d7.png"
       ],
       "published": false
     },
@@ -90,7 +90,7 @@
       "media_urls": [
         "https://raw.githubusercontent.com/tfmabed-star/kennti-content-calendar/main/media/56e56c634991bf59.png",
         "https://raw.githubusercontent.com/tfmabed-star/kennti-content-calendar/main/media/fe6cadce994d22ad.png",
-        "https://raw.githubusercontent.com/tfmabed-star/kennti-content-calendar/main/media/e51693f18f1fd1a4.png"
+        "https://raw.githubusercontent.com/tfmabed-star/kennti-content-calendar/main/media/814f09407add9f7d.png"
       ],
       "published": false
     },
@@ -144,7 +144,7 @@
         "https://raw.githubusercontent.com/tfmabed-star/kennti-content-calendar/main/media/096cae80c8875c8b.png",
         "https://raw.githubusercontent.com/tfmabed-star/kennti-content-calendar/main/media/afc36bf432288b51.png",
         "https://raw.githubusercontent.com/tfmabed-star/kennti-content-calendar/main/media/f4fe69509fd0a4b1.png",
-        "https://raw.githubusercontent.com/tfmabed-star/kennti-content-calendar/main/media/a75940f1938f650e.png",
+        "https://raw.githubusercontent.com/tfmabed-star/kennti-content-calendar/main/media/b84e111ef985d187.png",
         "https://raw.githubusercontent.com/tfmabed-star/kennti-content-calendar/main/media/6dae162b278bb7a6.png"
       ],
       "published": false
@@ -195,7 +195,7 @@
       "media_urls": [
         "https://raw.githubusercontent.com/tfmabed-star/kennti-content-calendar/main/media/c9d9d711dabbdf0d.png",
         "https://raw.githubusercontent.com/tfmabed-star/kennti-content-calendar/main/media/c8667a2387fe61cc.png",
-        "https://raw.githubusercontent.com/tfmabed-star/kennti-content-calendar/main/media/6aff6e99489e3a6f.png"
+        "https://raw.githubusercontent.com/tfmabed-star/kennti-content-calendar/main/media/a32af2cb059d1734.png"
       ],
       "published": false
     },
@@ -245,7 +245,7 @@
       "media_urls": [
         "https://raw.githubusercontent.com/tfmabed-star/kennti-content-calendar/main/media/067972e199b5f999.png",
         "https://raw.githubusercontent.com/tfmabed-star/kennti-content-calendar/main/media/cb8ca377963b6c3e.png",
-        "https://raw.githubusercontent.com/tfmabed-star/kennti-content-calendar/main/media/2ac170317342c1f8.png"
+        "https://raw.githubusercontent.com/tfmabed-star/kennti-content-calendar/main/media/638fb2e55d382df8.png"
       ],
       "published": false
     },
@@ -295,7 +295,7 @@
       "media_urls": [
         "https://raw.githubusercontent.com/tfmabed-star/kennti-content-calendar/main/media/1275d13f30454a7d.png",
         "https://raw.githubusercontent.com/tfmabed-star/kennti-content-calendar/main/media/2a9a57c69de330ff.png",
-        "https://raw.githubusercontent.com/tfmabed-star/kennti-content-calendar/main/media/742980cf2068d97f.png"
+        "https://raw.githubusercontent.com/tfmabed-star/kennti-content-calendar/main/media/bad21c46763a08d7.png"
       ],
       "published": false
     },
@@ -345,7 +345,7 @@
       "media_urls": [
         "https://raw.githubusercontent.com/tfmabed-star/kennti-content-calendar/main/media/56e56c634991bf59.png",
         "https://raw.githubusercontent.com/tfmabed-star/kennti-content-calendar/main/media/fe6cadce994d22ad.png",
-        "https://raw.githubusercontent.com/tfmabed-star/kennti-content-calendar/main/media/e51693f18f1fd1a4.png"
+        "https://raw.githubusercontent.com/tfmabed-star/kennti-content-calendar/main/media/814f09407add9f7d.png"
       ],
       "published": false
     },
